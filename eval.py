@@ -12,6 +12,7 @@ def compute_metrics(pred: torch.Tensor, gt: torch.Tensor, vis: torch.Tensor, thr
     epe = (diff * vis.float()).sum() / (vis.float().sum() + 1e-6)
     acc = ((diff < threshold) & vis).float().sum() / (vis.float().sum() + 1e-6)
     return epe, acc
+# Di tutte queste belle metriche dobbiamo capire quali siano veramente importanti o se dobbiamo calcolarne altre
 
 
 def eval_experiment(cfg: dict, data_root: str = "./subset_data", ckpt_dir: str = "./checkpoints"):

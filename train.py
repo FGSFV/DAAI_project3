@@ -46,14 +46,18 @@ class TrackerAdapter(nn.Module):
         dim = 2 if task == "2d" else 3
         self.pool = nn.AdaptiveAvgPool2d((1, 1))
         self.head = nn.Linear(3, dim)
+        # Ma scusate non deve confrontare i vari frame tra loro? Non implementa un vero modello così
 
     def forward(self, video, query_pts):
         # video: (B, T, C, H, W), query_pts: (B, N, ...)
+        # B(numero di video nel batch), T(fotogrammi), C(3 canali colore), H, W dal video, e N(numero di punti da tracciare)
         B, T, C, H, W = video.shape
         N = query_pts.shape[1]
         feat = self.pool(video.reshape(B * T, C, H, W)).flatten(1)  # (B*T, C)
-        pred = self.head(feat).reshape(B, T, 1, -1)                  # (B, T, 1, dim)
-        return pred.expand(-1, -1, N, -1)
+        pred = self.head(feat).reshape(B, T, 1, -1)                  # (B, T, 1, dim), 1 perchè
+        return pred.expand(-1, -1, N, -1) # Come mai restituisce N volte la stessa previsione??
+
+    # Penso che TrackerAdapter sia un placeholder, possiamo/dobbiamo cancellarlo e sostituirlo con i modelli veri?
 
 def train_experiment(cfg: dict, data_root: str = "./subset_data", save_dir: str = "./checkpoints"):
     os.makedirs(save_dir, exist_ok=True)
@@ -61,6 +65,7 @@ def train_experiment(cfg: dict, data_root: str = "./subset_data", save_dir: str 
     train_ds = TapSubsetDataset(data_root, task=cfg["task"], split="train", max_samples=cfg["max_videos"])
     train_loader = DataLoader(train_ds, batch_size=1, shuffle=True)
     model = TrackerAdapter(cfg["model"], cfg["task"]).to(device)
+    # Così il modello è solo maxpool + head
     optimizer = torch.optim.AdamW(model.parameters(), lr=cfg["lr"], weight_decay=1e-4)
 
     for epoch in range(cfg["epochs"]):
@@ -71,6 +76,7 @@ def train_experiment(cfg: dict, data_root: str = "./subset_data", save_dir: str 
             optimizer.zero_grad()
             pred = model(video, q_pts)
             loss = (torch.abs(pred - gt) * vis.unsqueeze(-1).float()).sum() / (vis.float().sum() * gt.shape[-1] + 1e-6)
+            # Non dobbiamo usare una loss standard? Questa cmq ha senso, magari è quella del paper visto che consideriamo anche Adams optimizer?
             loss.backward()
             optimizer.step()
             tr_losses.append(loss.item())
