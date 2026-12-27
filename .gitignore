@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+wandb/
+checkpoints/
+subset_data/
+tapnet/
+DAAI_project3/
+*.pt
+*.npz
+.env
+.idea/
