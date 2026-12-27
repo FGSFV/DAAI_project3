@@ -1,0 +1,62 @@
+_wandb:
+    value:
+        cli_version: 0.26.1
+        e:
+            kj8ufqazj4nkira1wmqmw3exs3rjqtj8:
+                codePath: train.py
+                codePathLocal: train.py
+                cpu_count: 8
+                cpu_count_logical: 16
+                cudaVersion: "13.5"
+                disk:
+                    /:
+                        total: "997908500480"
+                        used: "507142488064"
+                email: icogariglio@gmail.com
+                executable: C:\Users\ico-2\OneDrive - Politecnico di Torino\Corsi\Data analysis and Artificial Intelligence\Project\DAAI_project3\.venv\Scripts\python.exe
+                git:
+                    commit: 4653b01fabc0a37077b7408b6a3a2d491ce55b00
+                    remote: https://github.com/FGSFV/DAAI_project3.git
+                gpu: NVIDIA GeForce RTX 3060 Laptop GPU
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ampere
+                      memoryTotal: "6442450944"
+                      name: NVIDIA GeForce RTX 3060 Laptop GPU
+                      uuid: GPU-b065fe6a-f169-6453-0316-0eef642c51ae
+                host: PC-Politecnico
+                memory:
+                    total: "8588820480"
+                os: Windows-10-10.0.22000-SP0
+                program: C:\Users\ico-2\OneDrive - Politecnico di Torino\Corsi\Data analysis and Artificial Intelligence\Project\DAAI_project3\train.py
+                python: CPython 3.9.13
+                root: C:\Users\ico-2\OneDrive - Politecnico di Torino\Corsi\Data analysis and Artificial Intelligence\Project\DAAI_project3
+                startedAt: "2026-12-27T09:43:36.088790Z"
+                writerId: kj8ufqazj4nkira1wmqmw3exs3rjqtj8
+        m: []
+        python_version: 3.9.13
+        t:
+            "1":
+                - 1
+                - 41
+            "2":
+                - 1
+                - 41
+            "3":
+                - 16
+            "4": 3.9.13
+            "5": 0.26.1
+            "8":
+                - 3
+            "12": 0.26.1
+            "13": windows-amd64
+architecture:
+    value: CustomNet
+batch_size:
+    value: 32
+epochs:
+    value: 10
+learning_rate:
+    value: 0.001
+momentum:
+    value: 0.9

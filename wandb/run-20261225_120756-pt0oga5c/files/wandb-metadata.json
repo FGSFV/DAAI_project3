@@ -1,0 +1,39 @@
+{
+  "os":  "Windows-10-10.0.22000-SP0",
+  "python":  "CPython 3.9.13",
+  "startedAt":  "2026-12-25T11:07:56.236234Z",
+  "program":  "C:\\Users\\ico-2\\OneDrive - Politecnico di Torino\\Corsi\\Data analysis and Artificial Intelligence\\Esercitazioni\\Lab_3\\mldl_lab3\\train.py",
+  "codePath":  "train.py",
+  "codePathLocal":  "train.py",
+  "git":  {
+    "remote":  "https://github.com/FGSFV/mldl_lab3.git",
+    "commit":  "3833b2bb58902dc5c83e33e3e9fcc86b2f7b8ddc"
+  },
+  "email":  "icogariglio@gmail.com",
+  "root":  "C:\\Users\\ico-2\\OneDrive - Politecnico di Torino\\Corsi\\Data analysis and Artificial Intelligence\\Esercitazioni\\Lab_3\\mldl_lab3",
+  "host":  "PC-Politecnico",
+  "executable":  "C:\\Users\\ico-2\\OneDrive - Politecnico di Torino\\Corsi\\Data analysis and Artificial Intelligence\\Esercitazioni\\Lab_3\\mldl_lab3\\venv\\Scripts\\python.exe",
+  "cpu_count":  8,
+  "cpu_count_logical":  16,
+  "gpu":  "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "gpu_count":  1,
+  "disk":  {
+    "/":  {
+      "total":  "997908500480",
+      "used":  "479873064960"
+    }
+  },
+  "memory":  {
+    "total":  "8588820480"
+  },
+  "gpu_nvidia":  [
+    {
+      "name":  "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "memoryTotal":  "6442450944",
+      "architecture":  "Ampere",
+      "uuid":  "GPU-b065fe6a-f169-6453-0316-0eef642c51ae"
+    }
+  ],
+  "cudaVersion":  "13.5",
+  "writerId":  "jtm74sf4dvznusoa216003aqiqemg94g"
+}
