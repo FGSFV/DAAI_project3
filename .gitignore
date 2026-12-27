@@ -179,3 +179,15 @@ dataset/*
 !dataset/.gitkeep
 checkpoints/*.pth
 sample_grid.png
+
+# W&B local runs
+wandb/
+
+# Project data & checkpoints
+subset_data/
+data/
+tapnet/
+DAAI_project3/
+*.npz
+*.pt
+!checkpoints/.gitkeep
