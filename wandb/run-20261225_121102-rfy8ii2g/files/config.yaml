@@ -1,0 +1,62 @@
+_wandb:
+    value:
+        cli_version: 0.26.1
+        e:
+            tlb4cdmudenj5v08hmj5imrlxaaaedex:
+                codePath: train.py
+                codePathLocal: train.py
+                cpu_count: 8
+                cpu_count_logical: 16
+                cudaVersion: "13.5"
+                disk:
+                    /:
+                        total: "997908500480"
+                        used: "480359731200"
+                email: icogariglio@gmail.com
+                executable: C:\Users\ico-2\OneDrive - Politecnico di Torino\Corsi\Data analysis and Artificial Intelligence\Esercitazioni\Lab_3\mldl_lab3\venv\Scripts\python.exe
+                git:
+                    commit: 3833b2bb58902dc5c83e33e3e9fcc86b2f7b8ddc
+                    remote: https://github.com/FGSFV/mldl_lab3.git
+                gpu: NVIDIA GeForce RTX 3060 Laptop GPU
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ampere
+                      memoryTotal: "6442450944"
+                      name: NVIDIA GeForce RTX 3060 Laptop GPU
+                      uuid: GPU-b065fe6a-f169-6453-0316-0eef642c51ae
+                host: PC-Politecnico
+                memory:
+                    total: "8588820480"
+                os: Windows-10-10.0.22000-SP0
+                program: C:\Users\ico-2\OneDrive - Politecnico di Torino\Corsi\Data analysis and Artificial Intelligence\Esercitazioni\Lab_3\mldl_lab3\train.py
+                python: CPython 3.9.13
+                root: C:\Users\ico-2\OneDrive - Politecnico di Torino\Corsi\Data analysis and Artificial Intelligence\Esercitazioni\Lab_3\mldl_lab3
+                startedAt: "2026-12-25T11:11:02.473199Z"
+                writerId: tlb4cdmudenj5v08hmj5imrlxaaaedex
+        m: []
+        python_version: 3.9.13
+        t:
+            "1":
+                - 1
+                - 41
+            "2":
+                - 1
+                - 41
+            "3":
+                - 16
+            "4": 3.9.13
+            "5": 0.26.1
+            "8":
+                - 3
+            "12": 0.26.1
+            "13": windows-amd64
+architecture:
+    value: CustomNet
+batch_size:
+    value: 32
+epochs:
+    value: 10
+learning_rate:
+    value: 0.001
+momentum:
+    value: 0.9
