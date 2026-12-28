@@ -192,3 +192,6 @@ dataset/*
 !dataset/.gitkeep
 checkpoints/*.pth
 sample_grid.png
+*.pkl
+*.zip
+*.ckpt
