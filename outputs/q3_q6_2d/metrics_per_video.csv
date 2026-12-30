@@ -1,0 +1,181 @@
+method,video,occ_rate_pct,mean_speed_px,AJ_pct,delta_avg_pct,OA_pct,sec
+Pyramidal LK,bike-packing,38.7,20.98,20.52,29.21,53.04,0.286
+Pyramidal LK,blackswan,0.0,4.79,71.30,77.39,71.30,0.205
+Pyramidal LK,bmx-trees,37.7,19.61,9.41,15.87,44.70,0.174
+Pyramidal LK,breakdance,34.5,6.51,23.09,49.35,52.35,0.298
+Pyramidal LK,camel,15.8,10.37,57.08,58.85,70.00,0.317
+Pyramidal LK,car-roundabout,59.4,17.33,19.57,34.17,71.96,0.246
+Pyramidal LK,car-shadow,22.5,15.47,34.32,40.05,51.65,0.446
+Pyramidal LK,cows,0.8,7.65,79.21,84.47,86.96,0.500
+Pyramidal LK,dance-twirl,25.0,27.11,10.73,13.60,34.61,0.199
+Pyramidal LK,dog,30.4,26.95,26.96,34.01,55.22,0.186
+Pyramidal LK,dogs-jump,32.0,13.86,12.08,23.60,43.13,0.223
+Pyramidal LK,drift-chicane,49.0,5.94,51.75,72.95,69.57,0.743
+Pyramidal LK,drift-straight,66.8,36.94,52.46,55.17,86.96,0.307
+Pyramidal LK,goat,0.0,29.10,27.30,31.48,33.91,0.111
+Pyramidal LK,gold-fish,16.5,10.72,22.90,32.02,41.39,0.405
+Pyramidal LK,horsejump-high,4.7,14.26,6.98,9.58,13.74,0.211
+Pyramidal LK,india,33.5,15.78,43.73,48.18,66.78,0.511
+Pyramidal LK,judo,32.7,3.88,56.06,65.38,75.48,0.725
+Pyramidal LK,kite-surf,0.7,24.05,55.76,60.28,58.96,0.917
+Pyramidal LK,lab-coat,20.2,14.55,53.78,56.56,81.04,0.949
+Pyramidal LK,libby,74.3,22.08,6.92,24.50,79.30,0.112
+Pyramidal LK,loading,18.7,22.72,32.47,36.76,52.70,0.618
+Pyramidal LK,mbike-trick,21.8,17.20,48.80,58.47,67.30,0.840
+Pyramidal LK,motocross-jump,59.2,36.46,14.00,17.64,69.91,0.202
+Pyramidal LK,paragliding-launch,5.7,14.28,9.67,20.11,17.74,0.309
+Pyramidal LK,parkour,55.8,54.71,0.41,3.33,58.43,0.109
+Pyramidal LK,pigs,33.3,16.09,43.58,53.07,67.25,0.326
+Pyramidal LK,scooter-black,12.0,18.44,28.94,32.80,50.26,0.739
+Pyramidal LK,shooting,52.2,19.09,2.81,12.67,55.65,0.115
+Pyramidal LK,soapbox,33.5,28.48,33.12,40.75,58.09,0.418
+DINOv3 Similarity,bike-packing,38.7,20.98,19.97,33.47,59.65,39.187
+DINOv3 Similarity,blackswan,0.0,4.79,53.39,53.39,100.00,0.426
+DINOv3 Similarity,bmx-trees,37.7,19.61,28.77,47.39,60.70,0.540
+DINOv3 Similarity,breakdance,34.5,6.51,19.86,31.03,64.00,0.574
+DINOv3 Similarity,camel,15.8,10.37,21.83,26.15,83.48,0.467
+DINOv3 Similarity,car-roundabout,59.4,17.33,16.52,43.43,38.04,0.512
+DINOv3 Similarity,car-shadow,22.5,15.47,27.97,36.55,76.52,0.539
+DINOv3 Similarity,cows,0.8,7.65,42.26,42.63,99.13,0.499
+DINOv3 Similarity,dance-twirl,25.0,27.11,18.37,24.85,73.91,0.538
+DINOv3 Similarity,dog,30.4,26.95,24.35,35.67,68.26,0.453
+DINOv3 Similarity,dogs-jump,32.0,13.86,29.01,43.55,66.61,0.532
+DINOv3 Similarity,drift-chicane,49.0,5.94,20.35,41.64,48.87,0.558
+DINOv3 Similarity,drift-straight,66.8,36.94,10.71,35.40,30.26,0.585
+DINOv3 Similarity,goat,0.0,29.10,36.00,36.00,100.00,0.405
+DINOv3 Similarity,gold-fish,16.5,10.72,34.68,41.89,82.78,0.555
+DINOv3 Similarity,horsejump-high,4.7,14.26,39.97,42.01,95.13,0.549
+DINOv3 Similarity,india,33.5,15.78,24.87,38.24,65.04,0.541
+DINOv3 Similarity,judo,32.7,3.88,27.69,42.01,65.91,0.541
+DINOv3 Similarity,kite-surf,0.7,24.05,46.37,46.69,99.30,0.585
+DINOv3 Similarity,lab-coat,20.2,14.55,17.84,22.60,78.96,0.535
+DINOv3 Similarity,libby,74.3,22.08,8.17,36.43,22.43,0.589
+DINOv3 Similarity,loading,18.7,22.72,24.07,29.89,80.52,0.536
+DINOv3 Similarity,mbike-trick,21.8,17.20,22.12,28.65,77.22,0.527
+DINOv3 Similarity,motocross-jump,59.2,36.46,10.57,27.64,38.26,0.551
+DINOv3 Similarity,paragliding-launch,5.7,14.28,36.56,38.85,94.09,0.526
+DINOv3 Similarity,parkour,55.8,54.71,9.70,23.25,41.74,0.566
+DINOv3 Similarity,pigs,33.3,16.09,23.59,36.18,65.22,0.492
+DINOv3 Similarity,scooter-black,12.0,18.44,17.77,20.32,87.48,0.541
+DINOv3 Similarity,shooting,52.2,19.09,11.03,24.20,45.57,0.494
+DINOv3 Similarity,soapbox,33.5,28.48,11.44,17.59,65.04,0.576
+DINOv3 Prototype,bike-packing,38.7,20.98,19.37,32.48,59.65,39.315
+DINOv3 Prototype,blackswan,0.0,4.79,49.39,49.39,100.00,0.451
+DINOv3 Prototype,bmx-trees,37.7,19.61,25.67,42.29,60.70,0.649
+DINOv3 Prototype,breakdance,34.5,6.51,14.40,22.50,64.00,0.708
+DINOv3 Prototype,camel,15.8,10.37,19.22,23.02,83.48,0.528
+DINOv3 Prototype,car-roundabout,59.4,17.33,17.00,44.69,38.04,0.646
+DINOv3 Prototype,car-shadow,22.5,15.47,20.38,26.64,76.52,0.678
+DINOv3 Prototype,cows,0.8,7.65,34.52,34.82,99.13,0.559
+DINOv3 Prototype,dance-twirl,25.0,27.11,14.33,19.39,73.91,0.679
+DINOv3 Prototype,dog,30.4,26.95,22.09,32.36,68.26,0.522
+DINOv3 Prototype,dogs-jump,32.0,13.86,24.90,37.39,66.61,0.671
+DINOv3 Prototype,drift-chicane,49.0,5.94,19.79,40.50,48.87,0.701
+DINOv3 Prototype,drift-straight,66.8,36.94,9.50,31.38,30.26,0.767
+DINOv3 Prototype,goat,0.0,29.10,29.39,29.39,100.00,0.433
+DINOv3 Prototype,gold-fish,16.5,10.72,32.17,38.87,82.78,0.724
+DINOv3 Prototype,horsejump-high,4.7,14.26,33.70,35.43,95.13,0.727
+DINOv3 Prototype,india,33.5,15.78,22.75,34.97,65.04,0.689
+DINOv3 Prototype,judo,32.7,3.88,24.21,36.73,65.91,0.689
+DINOv3 Prototype,kite-surf,0.7,24.05,38.61,38.88,99.30,0.760
+DINOv3 Prototype,lab-coat,20.2,14.55,15.62,19.78,78.96,0.669
+DINOv3 Prototype,libby,74.3,22.08,7.83,34.88,22.43,0.718
+DINOv3 Prototype,loading,18.7,22.72,19.10,23.71,80.52,0.680
+DINOv3 Prototype,mbike-trick,21.8,17.20,18.68,24.19,77.22,0.668
+DINOv3 Prototype,motocross-jump,59.2,36.46,11.06,28.91,38.26,0.689
+DINOv3 Prototype,paragliding-launch,5.7,14.28,32.38,34.42,94.09,0.666
+DINOv3 Prototype,parkour,55.8,54.71,9.04,21.67,41.74,0.705
+DINOv3 Prototype,pigs,33.3,16.09,22.90,35.11,65.22,0.588
+DINOv3 Prototype,scooter-black,12.0,18.44,17.50,20.00,87.48,0.688
+DINOv3 Prototype,shooting,52.2,19.09,11.23,24.66,45.57,0.636
+DINOv3 Prototype,soapbox,33.5,28.48,12.21,18.77,65.04,0.724
+LK + DINOv3,bike-packing,38.7,20.98,26.96,45.19,59.65,40.674
+LK + DINOv3,blackswan,0.0,4.79,86.43,86.43,100.00,0.704
+LK + DINOv3,bmx-trees,37.7,19.61,30.50,50.26,60.70,2.004
+LK + DINOv3,breakdance,34.5,6.51,28.77,44.95,64.00,1.992
+LK + DINOv3,camel,15.8,10.37,55.48,66.46,83.48,1.025
+LK + DINOv3,car-roundabout,59.4,17.33,19.83,52.11,38.04,1.647
+LK + DINOv3,car-shadow,22.5,15.47,44.31,57.91,76.52,1.958
+LK + DINOv3,cows,0.8,7.65,83.30,84.04,99.13,1.054
+LK + DINOv3,dance-twirl,25.0,27.11,30.61,41.41,73.91,1.977
+LK + DINOv3,dog,30.4,26.95,32.09,47.01,68.26,1.020
+LK + DINOv3,dogs-jump,32.0,13.86,28.14,42.25,66.61,1.956
+LK + DINOv3,drift-chicane,49.0,5.94,36.07,73.81,48.87,1.954
+LK + DINOv3,drift-straight,66.8,36.94,19.61,64.14,31.30,1.931
+LK + DINOv3,goat,0.0,29.10,49.22,49.22,100.00,0.696
+LK + DINOv3,gold-fish,16.5,10.72,40.38,48.78,82.78,1.975
+LK + DINOv3,horsejump-high,4.7,14.26,48.90,51.41,95.13,1.969
+LK + DINOv3,india,33.5,15.78,36.80,56.58,65.04,1.914
+LK + DINOv3,judo,32.7,3.88,46.54,70.61,65.91,1.946
+LK + DINOv3,kite-surf,0.7,24.05,73.22,73.73,99.30,1.988
+LK + DINOv3,lab-coat,20.2,14.55,43.83,55.51,78.96,1.874
+LK + DINOv3,libby,74.3,22.08,8.49,37.83,22.43,1.940
+LK + DINOv3,loading,18.7,22.72,38.02,47.21,80.52,1.948
+LK + DINOv3,mbike-trick,21.8,17.20,43.86,56.80,77.22,1.930
+LK + DINOv3,motocross-jump,59.2,36.46,13.74,35.91,38.26,1.875
+LK + DINOv3,paragliding-launch,5.7,14.28,35.17,37.38,94.09,1.934
+LK + DINOv3,parkour,55.8,54.71,9.51,22.83,41.74,2.046
+LK + DINOv3,pigs,33.3,16.09,38.84,59.56,65.22,1.311
+LK + DINOv3,scooter-black,12.0,18.44,35.44,40.52,87.48,1.937
+LK + DINOv3,shooting,52.2,19.09,12.91,28.24,45.91,2.129
+LK + DINOv3,soapbox,33.5,28.48,25.39,39.04,65.04,2.036
+DINOv3 + Const. Vel.,bike-packing,38.7,20.98,19.97,33.47,59.65,39.283
+DINOv3 + Const. Vel.,blackswan,0.0,4.79,53.57,53.57,100.00,0.444
+DINOv3 + Const. Vel.,bmx-trees,37.7,19.61,28.77,47.39,60.70,0.619
+DINOv3 + Const. Vel.,breakdance,34.5,6.51,18.12,28.32,64.00,0.675
+DINOv3 + Const. Vel.,camel,15.8,10.37,24.09,28.85,83.48,0.508
+DINOv3 + Const. Vel.,car-roundabout,59.4,17.33,16.87,44.34,38.04,0.626
+DINOv3 + Const. Vel.,car-shadow,22.5,15.47,21.70,28.36,76.52,0.651
+DINOv3 + Const. Vel.,cows,0.8,7.65,42.26,42.63,99.13,0.543
+DINOv3 + Const. Vel.,dance-twirl,25.0,27.11,17.36,23.48,73.91,0.638
+DINOv3 + Const. Vel.,dog,30.4,26.95,24.00,35.16,68.26,0.493
+DINOv3 + Const. Vel.,dogs-jump,32.0,13.86,28.42,42.66,66.61,0.635
+DINOv3 + Const. Vel.,drift-chicane,49.0,5.94,20.94,42.85,48.87,0.651
+DINOv3 + Const. Vel.,drift-straight,66.8,36.94,9.05,29.66,31.13,0.683
+DINOv3 + Const. Vel.,goat,0.0,29.10,33.57,33.57,100.00,0.427
+DINOv3 + Const. Vel.,gold-fish,16.5,10.72,37.01,44.71,82.78,0.653
+DINOv3 + Const. Vel.,horsejump-high,4.7,14.26,38.85,40.84,95.13,0.662
+DINOv3 + Const. Vel.,india,33.5,15.78,22.92,35.24,65.04,0.644
+DINOv3 + Const. Vel.,judo,32.7,3.88,28.63,43.43,65.91,0.656
+DINOv3 + Const. Vel.,kite-surf,0.7,24.05,47.06,47.39,99.30,0.695
+DINOv3 + Const. Vel.,lab-coat,20.2,14.55,18.64,23.61,78.96,0.634
+DINOv3 + Const. Vel.,libby,74.3,22.08,8.66,38.60,22.43,0.768
+DINOv3 + Const. Vel.,loading,18.7,22.72,24.94,30.97,80.52,0.648
+DINOv3 + Const. Vel.,mbike-trick,21.8,17.20,21.46,27.79,77.22,0.650
+DINOv3 + Const. Vel.,motocross-jump,59.2,36.46,9.97,26.00,38.43,0.650
+DINOv3 + Const. Vel.,paragliding-launch,5.7,14.28,38.75,41.18,94.09,0.619
+DINOv3 + Const. Vel.,parkour,55.8,54.71,7.52,17.92,42.26,0.652
+DINOv3 + Const. Vel.,pigs,33.3,16.09,24.17,37.07,65.22,0.569
+DINOv3 + Const. Vel.,scooter-black,12.0,18.44,20.10,22.98,87.48,0.622
+DINOv3 + Const. Vel.,shooting,52.2,19.09,11.44,25.11,45.57,0.588
+DINOv3 + Const. Vel.,soapbox,33.5,28.48,13.91,21.39,65.04,0.672
+CoTracker3,bike-packing,38.7,20.98,48.99,67.99,78.43,1.734
+CoTracker3,blackswan,0.0,4.79,98.43,99.30,99.13,0.385
+CoTracker3,bmx-trees,37.7,19.61,49.31,73.07,73.22,0.466
+CoTracker3,breakdance,34.5,6.51,73.16,81.85,88.52,0.388
+CoTracker3,camel,15.8,10.37,85.91,86.35,99.57,0.400
+CoTracker3,car-roundabout,59.4,17.33,57.98,70.97,89.78,0.484
+CoTracker3,car-shadow,22.5,15.47,87.78,95.73,93.22,0.468
+CoTracker3,cows,0.8,7.65,87.02,91.23,95.22,0.426
+CoTracker3,dance-twirl,25.0,27.11,69.95,81.27,84.52,0.430
+CoTracker3,dog,30.4,26.95,53.04,69.55,79.57,0.400
+CoTracker3,dogs-jump,32.0,13.86,69.64,77.75,89.91,0.373
+CoTracker3,drift-chicane,49.0,5.94,79.86,92.03,92.70,0.461
+CoTracker3,drift-straight,66.8,36.94,88.59,91.03,98.61,0.394
+CoTracker3,goat,0.0,29.10,76.00,76.00,100.00,0.423
+CoTracker3,gold-fish,16.5,10.72,63.78,73.74,86.78,0.441
+CoTracker3,horsejump-high,4.7,14.26,72.35,79.23,89.57,0.433
+CoTracker3,india,33.5,15.78,80.89,86.47,95.65,0.420
+CoTracker3,judo,32.7,3.88,64.87,80.16,81.57,0.415
+CoTracker3,kite-surf,0.7,24.05,86.16,87.36,95.83,0.399
+CoTracker3,lab-coat,20.2,14.55,63.92,66.08,96.87,0.433
+CoTracker3,libby,74.3,22.08,30.63,53.95,85.04,0.397
+CoTracker3,loading,18.7,22.72,65.96,74.13,89.74,0.437
+CoTracker3,mbike-trick,21.8,17.20,60.49,69.14,87.30,0.413
+CoTracker3,motocross-jump,59.2,36.46,57.64,65.73,93.04,0.411
+CoTracker3,paragliding-launch,5.7,14.28,47.45,63.11,69.04,0.440
+CoTracker3,parkour,55.8,54.71,21.93,32.25,71.65,0.430
+CoTracker3,pigs,33.3,16.09,68.93,76.27,91.88,0.403
+CoTracker3,scooter-black,12.0,18.44,62.11,69.98,89.91,0.448
+CoTracker3,shooting,52.2,19.09,40.77,62.90,78.26,0.446
+CoTracker3,soapbox,33.5,28.48,63.65,72.83,87.48,0.440

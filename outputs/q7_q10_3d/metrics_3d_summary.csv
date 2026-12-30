@@ -1,0 +1,8 @@
+method,label,AJ3D_global_pct,APD3D_global_pct,AJ3D_traj_pct,APD3D_traj_pct,OA_pct,median_err_m,depth_absrel,reproj_err_px,source
+cotracker3_3d,CoTracker3 -> 3D,38.99,50.74,45.53,59.10,78.37,0.232,0.076,5.74,measured
+lk_dinov3_3d,LK + DINOv3 -> 3D,33.26,44.29,38.75,51.59,74.46,0.269,0.082,13.60,measured
+dinov3_sim_3d,DINOv3 Sim -> 3D,32.85,43.78,38.00,50.70,74.46,0.268,0.082,13.75,measured
+dinov3_proto_3d,DINOv3 Proto -> 3D,32.83,43.75,38.13,50.88,74.49,0.266,0.081,15.14,measured
+const_vel_3d,Constant Velocity 3D,11.58,15.57,13.28,18.04,74.15,1.200,0.265,55176.36,measured
+opend4rt_3d,OpenD4RT (nativo 3D),8.12,12.56,,,82.14,,,,q2_ref_12f
+lk_3d,Pyramidal LK -> 3D,7.60,18.89,11.02,29.90,39.01,0.749,0.221,46.61,measured

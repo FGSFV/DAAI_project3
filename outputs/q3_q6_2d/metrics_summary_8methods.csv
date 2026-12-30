@@ -1,0 +1,7 @@
+method,label,AJ_pct,delta_avg_pct,OA_pct,avg_sec_per_video,num_videos,source
+cotracker3,CoTracker3,65.91,75.58,88.40,0.468,30,measured
+lk_dinov3,LK + DINOv3,37.41,52.24,69.18,3.045,30,measured
+lk,Pyramidal LK,31.86,39.74,57.98,0.392,30,measured
+dinov3_sim,DINOv3 Similarity,24.53,34.92,69.14,1.817,30,measured
+dinov3_cv,DINOv3 + Const. Vel.,24.42,34.62,69.19,1.908,30,measured
+dinov3_proto,DINOv3 Prototype,21.63,31.24,69.14,1.944,30,measured
